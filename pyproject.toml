@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "kscan"
+version = "0.1.0"
+description = "Developer CLI toolkit: analyze code and generate .gitignore files"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Javier Frías Jiménez", email = "javifriasj@gmail.com" }]
+requires-python = ">=3.9"
+keywords = ["cli", "developer-tools", "code-analysis", "gitignore"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.0",
+]
+
+[project.scripts]
+kscan = "kscan.main:main"
+
+[project.urls]
+Homepage = "https://github.com/javifriasj/kscan"
+Repository = "https://github.com/javifriasj/kscan"
+Issues = "https://github.com/javifriasj/kscan/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kscan*"]
